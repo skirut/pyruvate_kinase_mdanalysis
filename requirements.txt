@@ -1,0 +1,15 @@
+numpy
+pandas
+MODELLER
+ACEMD
+LAYERS
+NACESS
+Boxshade
+matplotlib
+scikit-learn
+umap-learn
+MDAnalysis
+biopython
+scipy
+seaborn
+adjustText
