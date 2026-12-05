@@ -160,4 +160,4 @@ SRM University AP
 
 ## Citation
 
-Citation information will be added upon publication.
+Kiruthiga Shankar Kumar, Naga Bhushana Rao Karampudi; Molecular Dynamics Simulation Studies of Pyruvate Kinase Isoforms: Exploring Their Structural and Functional Dynamics in Cancer Metabolism. ACS Omega 2026; https://doi.org/10.1021/acsomega.6c10287
